@@ -2,12 +2,11 @@ name: Update M3U Playlist
 
 on:
   schedule:
-    # Har 15 minute par chalega
     - cron: '*/15 * * * *'
-  workflow_dispatch: # Manual run ke liye
+  workflow_dispatch:
 
 permissions:
-  contents: write # Push karne ke liye zaroori
+  contents: write
 
 jobs:
   update-playlist:
@@ -16,7 +15,7 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0 # Pull karne ke liye history chahiye
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -27,19 +26,19 @@ jobs:
         run: |
           python -m pip install --upgrade pip
 
-      - name: Run Python Script
-        run: python Depas.py   # <--- Yahan script ka naam change kiya
+      - name: Run M3U Filter Script
+        run: python Depas.py
 
       - name: Commit and Push Changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           
-          # 1. Pehle latest pull karo taaki 'rejected' error na aaye
-          git pull --rebase origin main
-          
-          # 2. Saari files add karo
+          # 1. Pehle saari nayi files add karo
           git add .
+          
+          # 2. Ab pull karo (kyunki ab koi unstaged change nahi bacha)
+          git pull --rebase origin main
           
           # 3. Commit karo (agar change hua ho)
           git diff --staged --quiet || git commit -m "Auto-update M3U: $(date -u +%F_%H:%M)"
