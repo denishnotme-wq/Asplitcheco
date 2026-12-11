@@ -1,9 +1,7 @@
 name: Update M3U Playlist
 
 on:
-  schedule:
-    - cron: '*/15 * * * *'
-  workflow_dispatch:
+  workflow_dispatch: # Manual run aur external trigger ke liye
 
 permissions:
   contents: write
@@ -33,15 +31,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          
-          # 1. Pehle saari nayi files add karo
           git add .
-          
-          # 2. Ab pull karo (kyunki ab koi unstaged change nahi bacha)
           git pull --rebase origin main
-          
-          # 3. Commit karo (agar change hua ho)
           git diff --staged --quiet || git commit -m "Auto-update M3U: $(date -u +%F_%H:%M)"
-          
-          # 4. Push karo
           git push
