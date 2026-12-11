@@ -1,7 +1,7 @@
 name: Update M3U Playlist
 
 on:
-  workflow_dispatch: # Manual run aur external trigger ke liye
+  workflow_dispatch: 
 
 permissions:
   contents: write
@@ -27,11 +27,19 @@ jobs:
       - name: Run M3U Filter Script
         run: python Depas.py
 
-      - name: Commit and Push Changes
+      - name: Force Overwrite and Push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          
+          # 1. Nayi file add karo
           git add .
-          git pull --rebase origin main
-          git diff --staged --quiet || git commit -m "Auto-update M3U: $(date -u +%F_%H:%M)"
-          git push
+          
+          # 2. Commit karo
+          git commit -m "Auto-update M3U: $(date -u +%F_%H:%M)" || echo "No changes"
+          
+          # 3. Pull karo taaki remote ki latest history mil jaye (conflict ignore karke)
+          git pull --rebase origin main -X ours || true
+          
+          # 4. FORCE PUSH karo (Ye purani file ko completely nayi file se replace kar dega)
+          git push origin main --force
