@@ -1,217 +1,50 @@
 #EXTM3U url-tvg=""
-#EXTINF:-1 tvg-id="772" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Serie A",00:00 - 02:30 - Serie A: Milan vs Como - BEIN SPORTS FHD
+#EXTINF:-1 tvg-id="21" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="NEW ZEALAND TOUR OF AUSTRALIA",07:30 - 15:00 - NEW ZEALAND TOUR OF AUSTRALIA: AUS vs NZ - Willow Cricbuzz - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-#EXTINF:-1 tvg-id="772" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Serie A",00:00 - 02:30 - Serie A: Milan vs Como - SPORT CZ FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#KODIPROP:inputstream.adaptive.license_key=ae1b2c3172ac7dd1fe99b3381bcdf896:f968eb2cfc31f2479903e466ad2748f8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/shiswkbmz9/out/v1/3264ef4fe89d4869bcc1c4dc1e13c4ef/cenc.mpd
 
-#EXTINF:-1 tvg-id="772" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Serie A",00:00 - 02:30 - Serie A: Milan vs Como - GHD SPORTS HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.59/hls/LWWWAAAAQQQQ.m3u8
-
-#EXTINF:-1 tvg-id="772" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Serie A",00:00 - 02:30 - Serie A: Milan vs Como - CN SERVER HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live05.yefpwmc.app/live/75748097_tsc.m3u8
-
-#EXTINF:-1 tvg-id="750" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Premier League",00:30 - 03:00 - Premier League: Liverpool vs Tottenham - FUBO SPORTS - FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=594d39417928630c13797dd096333b94:638a0c713e9c281b5d4079b8baea521d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6boqtolda9/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd
-
-#EXTINF:-1 tvg-id="750" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Premier League",00:30 - 03:00 - Premier League: Liverpool vs Tottenham - SKY SPORTS EPL - FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-#EXTINF:-1 tvg-id="750" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Premier League",00:30 - 03:00 - Premier League: Liverpool vs Tottenham - PEACOCK TV HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://chatgpt.hereisman.net/playlist/62930/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 tvg-id="750" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Premier League",00:30 - 03:00 - Premier League: Liverpool vs Tottenham - GHD SPORTS HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/Q5555AAQQQ.m3u8
-
-#EXTINF:-1 tvg-id="750" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Premier League",00:30 - 03:00 - Premier League: Liverpool vs Tottenham - SKY SPORTS EPL - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0mpd
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=
-
-#EXTINF:-1 tvg-id="750" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Premier League",00:30 - 03:00 - Premier League: Liverpool vs Tottenham - CN SERVER HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live05.yefpwmc.app/live/33982309_tsc.m3u8
-
-#EXTINF:-1 tvg-id="750" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Premier League",00:30 - 03:00 - Premier League: Liverpool vs Tottenham - FAST SERVER HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558677_gqzm.m3u8?auth_key=1797704562-0-0-1b5a06666ad2e984b6e6b4037df05c6d&token=b534e046424d079e&device=4&platform=rrty
-
-#EXTINF:-1 tvg-id="750" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Premier League",00:30 - 03:00 - Premier League: Liverpool vs Tottenham - HD SERVER 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797701793-0-0-2ba27bc341cc940bf494ea7cbb7c067b
-
-#EXTINF:-1 tvg-id="750" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Premier League",00:30 - 03:00 - Premier League: Liverpool vs Tottenham - MYCO TV FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-referrer=https://myco.io/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://ml-pull-rtmp-pk1.myco.io/EPLBONGO5/hls/index.m3u8
-
-#EXTINF:-1 tvg-id="750" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Premier League",00:30 - 03:00 - Premier League: Liverpool vs Tottenham - BeIN Arabic HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
-
-#EXTINF:-1 tvg-id="768" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",00:30 - 03:00 - LaLiga: Osasuna vs Villarreal - BeIN SPORTS FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-
-#EXTINF:-1 tvg-id="768" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",00:30 - 03:00 - LaLiga: Osasuna vs Villarreal - PREMIERE SPORTS FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-
-#EXTINF:-1 tvg-id="768" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",00:30 - 03:00 - LaLiga: Osasuna vs Villarreal - FANCODE ENG - AQ
+#EXTINF:-1 tvg-id="21" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="NEW ZEALAND TOUR OF AUSTRALIA",07:30 - 15:00 - NEW ZEALAND TOUR OF AUSTRALIA: AUS vs NZ - FANCODE ENG AQ 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
 
-#EXTINF:-1 tvg-id="768" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",00:30 - 03:00 - LaLiga: Osasuna vs Villarreal - D SPORTS FHD
+#EXTINF:-1 tvg-id="21" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="NEW ZEALAND TOUR OF AUSTRALIA",07:30 - 15:00 - NEW ZEALAND TOUR OF AUSTRALIA: AUS vs NZ - TNT SPORTS FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+#EXTVLCOPT:http-origin=https://amazon.com
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 
-#EXTINF:-1 tvg-id="768" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",00:30 - 03:00 - LaLiga: Osasuna vs Villarreal - ESPN DEPORTES FHD
+#EXTINF:-1 tvg-id="21" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="NEW ZEALAND TOUR OF AUSTRALIA",07:30 - 15:00 - NEW ZEALAND TOUR OF AUSTRALIA: AUS vs NZ - Willow ALT - FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+#KODIPROP:inputstream.adaptive.license_key=ae1b2c3172ac7dd1fe99b3381bcdf896:f968eb2cfc31f2479903e466ad2748f8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/shiswkbmz9/out/v1/3264ef4fe89d4869bcc1c4dc1e13c4ef/cenc.mpd
 
-#EXTINF:-1 tvg-id="768" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",00:30 - 03:00 - LaLiga: Osasuna vs Villarreal - CN SERVER HD
+#EXTINF:-1 tvg-id="21" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="NEW ZEALAND TOUR OF AUSTRALIA",07:30 - 15:00 - NEW ZEALAND TOUR OF AUSTRALIA: AUS vs NZ - PTV SPORTS - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live05.yefpwmc.app/live/78905744_tsc.m3u8
+https://live.msnetworks.net/ptv-sports/master.m3u8
 
-#EXTINF:-1 tvg-id="768" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",00:30 - 03:00 - LaLiga: Osasuna vs Villarreal - GHD SPORTS HD
+#EXTINF:-1 tvg-id="21" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="NEW ZEALAND TOUR OF AUSTRALIA",07:30 - 15:00 - NEW ZEALAND TOUR OF AUSTRALIA: AUS vs NZ - Willow Cricket HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.59/hls/I333.m3u8
-
-#EXTINF:-1 tvg-id="768" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",00:30 - 03:00 - LaLiga: Osasuna vs Villarreal - HD SERVER 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
-
-#EXTINF:-1 tvg-id="795" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Serie A",02:45 - 05:15 - Serie A: Roma vs Juventus - CBS GOLAZO AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
-
-#EXTINF:-1 tvg-id="795" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Serie A",02:45 - 05:15 - Serie A: Roma vs Juventus - SPORT CZ FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-id="795" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Serie A",02:45 - 05:15 - Serie A: Roma vs Juventus - CN SERVER HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live05.yefpwmc.app/live/16226575_tsc.m3u8
-
-#EXTINF:-1 tvg-id="800" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",03:00 - 05:30 - LaLiga: Barcelona vs Real Sociedad - beIN SPORTS - FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-
-#EXTINF:-1 tvg-id="800" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",03:00 - 05:30 - LaLiga: Barcelona vs Real Sociedad - FANCODE ENG - FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-
-#EXTINF:-1 tvg-id="800" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",03:00 - 05:30 - LaLiga: Barcelona vs Real Sociedad - ESPN DEPORTES - FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
-
-#EXTINF:-1 tvg-id="800" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",03:00 - 05:30 - LaLiga: Barcelona vs Real Sociedad - CN SERVER HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live05.yefpwmc.app/live/33982309_tsc.m3u8
-
-#EXTINF:-1 tvg-id="800" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",03:00 - 05:30 - LaLiga: Barcelona vs Real Sociedad - HD SERVER 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+http://193.47.62.55/hls/55GGG.m3u8
 
 #EXTINF:-1 tvg-id="759" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark" group-title="Mens CWC Qualifiers Playoff",10:15 - 16:45 - Mens CWC Qualifiers Playoff: ITA vs JSY - ICC TV ENG AQ
 #KODIPROP:inputstream=inputstream.adaptive
@@ -250,7 +83,43 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4251663_english_hls_07d9a9cc5173554_1ta-di_h264/index.m3u8
 
-#EXTINF:-1 tvg-id="1202" tvg-logo="https://cdn.shortpixel.ai/spai/q_glossy+ret_img+to_webp/www.bizasialive.com/wp-content/uploads/2026/12/asiacup-u19-cricket.jpg" group-title="ACC WOMEN'S U19 ASIA CUP, Final 🔥",15:30 - 23:00 - ACC WOMEN'S U19 ASIA CUP, Final 🔥: India W, U19 vs Sri Lanka W, U19 - WILLOW CRICBUZZ - FHD
+#EXTINF:-1 tvg-id="1152" tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/Big-Bash-League-Logo.png" group-title="BIG BASH LEAGUE",15:15 - 20:01 - BIG BASH LEAGUE: BBL vs BBL - Willow Cricbuzz AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cfbd989fbd676cdc3f677529ecdd6891:df96d77a048385d92920d35856bfaed0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ltxgrmamei/out/v1/04dbc98f37e6440ab0aa2129f7b8b1a0/cenc.mpd
+
+#EXTINF:-1 tvg-id="1152" tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/Big-Bash-League-Logo.png" group-title="BIG BASH LEAGUE",15:15 - 20:01 - BIG BASH LEAGUE: BBL vs BBL - Willow CH2 AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cfbd989fbd676cdc3f677529ecdd6891:df96d77a048385d92920d35856bfaed0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ltxgrmamei/out/v1/04dbc98f37e6440ab0aa2129f7b8b1a0/cenc.mpd
+
+#EXTINF:-1 tvg-id="1152" tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/Big-Bash-League-Logo.png" group-title="BIG BASH LEAGUE",15:15 - 20:01 - BIG BASH LEAGUE: BBL vs BBL - TAPMAD ASIA AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8
+
+#EXTINF:-1 tvg-id="1152" tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/Big-Bash-League-Logo.png" group-title="BIG BASH LEAGUE",15:15 - 20:01 - BIG BASH LEAGUE: BBL vs BBL - SKY SPORTS+ HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+http://193.47.62.41/hls/OOOOAAAAAQ.m3u8
+
+#EXTINF:-1 tvg-id="1152" tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/Big-Bash-League-Logo.png" group-title="BIG BASH LEAGUE",15:15 - 20:01 - BIG BASH LEAGUE: BBL vs BBL - PTV SPORTS - FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="1202" tvg-logo="https://cdn.shortpixel.ai/spai/q_glossy+ret_img+to_webp/www.bizasialive.com/wp-content/uploads/2026/12/asiacup-u19-cricket.jpg" group-title="ACC WOMEN'S U19 ASIA CUP, Final 🔥",15:30 - 23:00 - ACC WOMEN'S U19 ASIA CUP, Final 🔥: Sri Lanka W, U19 vs India W, U19 - WILLOW CRICBUZZ - FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -258,7 +127,7 @@ https://in-mc-vod.fancode.com/mumbai/4251663_english_hls_07d9a9cc5173554_1ta-di_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1se7tjrcbw/out/v1/ac87fc6bcbd64720ab1284d16a91f3f2/cenc.mpd
 
-#EXTINF:-1 tvg-id="1202" tvg-logo="https://cdn.shortpixel.ai/spai/q_glossy+ret_img+to_webp/www.bizasialive.com/wp-content/uploads/2026/12/asiacup-u19-cricket.jpg" group-title="ACC WOMEN'S U19 ASIA CUP, Final 🔥",15:30 - 23:00 - ACC WOMEN'S U19 ASIA CUP, Final 🔥: India W, U19 vs Sri Lanka W, U19 - SonyLiv English AQ
+#EXTINF:-1 tvg-id="1202" tvg-logo="https://cdn.shortpixel.ai/spai/q_glossy+ret_img+to_webp/www.bizasialive.com/wp-content/uploads/2026/12/asiacup-u19-cricket.jpg" group-title="ACC WOMEN'S U19 ASIA CUP, Final 🔥",15:30 - 23:00 - ACC WOMEN'S U19 ASIA CUP, Final 🔥: Sri Lanka W, U19 vs India W, U19 - SonyLiv English AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
@@ -266,7 +135,7 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1se7tjrc
 #EXTVLCOPT:http-origin=https://www.sonyliv.com
 https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8
 
-#EXTINF:-1 tvg-id="1202" tvg-logo="https://cdn.shortpixel.ai/spai/q_glossy+ret_img+to_webp/www.bizasialive.com/wp-content/uploads/2026/12/asiacup-u19-cricket.jpg" group-title="ACC WOMEN'S U19 ASIA CUP, Final 🔥",15:30 - 23:00 - ACC WOMEN'S U19 ASIA CUP, Final 🔥: India W, U19 vs Sri Lanka W, U19 - WILLOW ALT - FHD
+#EXTINF:-1 tvg-id="1202" tvg-logo="https://cdn.shortpixel.ai/spai/q_glossy+ret_img+to_webp/www.bizasialive.com/wp-content/uploads/2026/12/asiacup-u19-cricket.jpg" group-title="ACC WOMEN'S U19 ASIA CUP, Final 🔥",15:30 - 23:00 - ACC WOMEN'S U19 ASIA CUP, Final 🔥: Sri Lanka W, U19 vs India W, U19 - WILLOW ALT - FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -274,7 +143,7 @@ https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1se7tjrcbw/out/v1/ac87fc6bcbd64720ab1284d16a91f3f2/cenc.mpd
 
-#EXTINF:-1 tvg-id="1202" tvg-logo="https://cdn.shortpixel.ai/spai/q_glossy+ret_img+to_webp/www.bizasialive.com/wp-content/uploads/2026/12/asiacup-u19-cricket.jpg" group-title="ACC WOMEN'S U19 ASIA CUP, Final 🔥",15:30 - 23:00 - ACC WOMEN'S U19 ASIA CUP, Final 🔥: India W, U19 vs Sri Lanka W, U19 - STARZPLAY - FHD
+#EXTINF:-1 tvg-id="1202" tvg-logo="https://cdn.shortpixel.ai/spai/q_glossy+ret_img+to_webp/www.bizasialive.com/wp-content/uploads/2026/12/asiacup-u19-cricket.jpg" group-title="ACC WOMEN'S U19 ASIA CUP, Final 🔥",15:30 - 23:00 - ACC WOMEN'S U19 ASIA CUP, Final 🔥: Sri Lanka W, U19 vs India W, U19 - STARZPLAY - FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -282,7 +151,7 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
 
-#EXTINF:-1 tvg-id="1202" tvg-logo="https://cdn.shortpixel.ai/spai/q_glossy+ret_img+to_webp/www.bizasialive.com/wp-content/uploads/2026/12/asiacup-u19-cricket.jpg" group-title="ACC WOMEN'S U19 ASIA CUP, Final 🔥",15:30 - 23:00 - ACC WOMEN'S U19 ASIA CUP, Final 🔥: India W, U19 vs Sri Lanka W, U19 - T SPORTS HD
+#EXTINF:-1 tvg-id="1202" tvg-logo="https://cdn.shortpixel.ai/spai/q_glossy+ret_img+to_webp/www.bizasialive.com/wp-content/uploads/2026/12/asiacup-u19-cricket.jpg" group-title="ACC WOMEN'S U19 ASIA CUP, Final 🔥",15:30 - 23:00 - ACC WOMEN'S U19 ASIA CUP, Final 🔥: Sri Lanka W, U19 vs India W, U19 - T SPORTS HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
