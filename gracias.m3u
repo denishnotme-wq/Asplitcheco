@@ -29,46 +29,6 @@ http://193.47.62.59/hls/LWWWAAAAQQQQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://live05.yefpwmc.app/live/75748097_tsc.m3u8
 
-#EXTINF:-1 tvg-id="824" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Coupe de France",00:00 - 02:30 - Coupe de France: Chateaubriant vs Brest - GHD SPORTS HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.59/hls/LWWWA.m3u8
-
-#EXTINF:-1 tvg-id="825" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Coupe de France",00:00 - 02:30 - Coupe de France: Lannion vs Le Mans - GHD SPORTS HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.59/hls/LWWWAAA.m3u8
-
-#EXTINF:-1 tvg-id="826" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Coupe de France",00:00 - 02:30 - Coupe de France: Racing Club vs Le Havre - GHD SPORTS HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-http://193.47.62.59/hls/LWWWAAAA.m3u8
-
-#EXTINF:-1 tvg-id="1003" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Coupe de France",00:00 - 02:30 - Coupe de France: St Paul en Jarez vs Troyes - GHD SPORTS HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-http://193.47.62.59/hls/LWWWAAAAQ.m3u8
-
-#EXTINF:-1 tvg-id="1004" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Coupe de France",00:00 - 02:30 - Coupe de France: Cosne vs Auxerre - GHD SPORTS HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-http://193.47.62.59/hls/LWWWAA.m3u8
-
 #EXTINF:-1 tvg-id="750" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Premier League",00:30 - 03:00 - Premier League: Liverpool vs Tottenham - FUBO SPORTS - FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -135,39 +95,6 @@ https://ml-pull-rtmp-pk1.myco.io/EPLBONGO5/hls/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
 
-#EXTINF:-1 tvg-id="1023" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark" group-title="Bundesliga",00:30 - 03:00 - Bundesliga: Leipzig vs Dortmund - BEIN SPORTS FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-
-#EXTINF:-1 tvg-id="1023" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark" group-title="Bundesliga",00:30 - 03:00 - Bundesliga: Leipzig vs Dortmund - USA SPORTS HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://chatgpt.hereisman.net/playlist/62928/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 tvg-id="1023" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark" group-title="Bundesliga",00:30 - 03:00 - Bundesliga: Leipzig vs Dortmund - GHD SPORTS HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.59/hls/Q999AAAAAQ.m3u8
-
-#EXTINF:-1 tvg-id="1023" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark" group-title="Bundesliga",00:30 - 03:00 - Bundesliga: Leipzig vs Dortmund - CN SERVER HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live05.yefpwmc.app/live/07428422_tsc.m3u8
-
-#EXTINF:-1 tvg-id="1023" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark" group-title="Bundesliga",00:30 - 03:00 - Bundesliga: Leipzig vs Dortmund - FAST SERVER HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566288_gqzm.m3u8?auth_key=1797704562-0-0-8f89b490d2cff95cd21f457451b528b4&token=b4e3053268a206c5&device=4&platform=rrty
-
 #EXTINF:-1 tvg-id="768" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",00:30 - 03:00 - LaLiga: Osasuna vs Villarreal - BeIN SPORTS FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -228,26 +155,6 @@ http://193.47.62.59/hls/I333.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
 
-#EXTINF:-1 tvg-id="805" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Liga Portugal Betclic",01:00 - 03:30 - Liga Portugal Betclic: Alverca vs Gil Vicente - GHD SPORTS SD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.59/hls/I333AAAQ.m3u8
-
-#EXTINF:-1 tvg-id="805" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Liga Portugal Betclic",01:00 - 03:30 - Liga Portugal Betclic: Alverca vs Gil Vicente - CN SERVER HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live05.yefpwmc.app/live/14707124_tsc.m3u8
-
-#EXTINF:-1 tvg-id="805" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Liga Portugal Betclic",01:00 - 03:30 - Liga Portugal Betclic: Alverca vs Gil Vicente - HD SERVER 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
-
 #EXTINF:-1 tvg-id="795" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Serie A",02:45 - 05:15 - Serie A: Roma vs Juventus - CBS GOLAZO AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -269,18 +176,6 @@ https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://live05.yefpwmc.app/live/16226575_tsc.m3u8
-
-#EXTINF:-1 tvg-id="1062" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Coupe de France",03:00 - 05:30 - Coupe de France: Saint-Pierre Milizac vs PSG - HD SERVER 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
-
-#EXTINF:-1 tvg-id="1062" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Coupe de France",03:00 - 05:30 - Coupe de France: Saint-Pierre Milizac vs PSG - CN SERVER HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live05.yefpwmc.app/live/97885009_tsc.m3u8
 
 #EXTINF:-1 tvg-id="800" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",03:00 - 05:30 - LaLiga: Barcelona vs Real Sociedad - beIN SPORTS - FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -317,18 +212,6 @@ https://live05.yefpwmc.app/live/33982309_tsc.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="989" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Liga Portugal Betclic",03:30 - 06:00 - Liga Portugal Betclic: Arouca vs Casa Pia - CN SERVER HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live05.yefpwmc.app/live/18812304_tsc.m3u8
-
-#EXTINF:-1 tvg-id="989" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Liga Portugal Betclic",03:30 - 06:00 - Liga Portugal Betclic: Arouca vs Casa Pia - HD SERVER 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live3979.zundrixmediapipeline.com/live/channel23.m3u8
 
 #EXTINF:-1 tvg-id="759" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark" group-title="Mens CWC Qualifiers Playoff",10:15 - 16:45 - Mens CWC Qualifiers Playoff: ITA vs JSY - ICC TV ENG AQ
 #KODIPROP:inputstream=inputstream.adaptive
