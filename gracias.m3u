@@ -229,17 +229,17 @@ https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=00ba1246b8dc4783fb36511dc0333e1f:0626f88483f3aec1592f4ef815b92ebc
+#KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ofvvguo95r/out/v1/ba44a38786294251a32bc59dcc215d2c/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
 
 #EXTINF:-1 tvg-id="1152" tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/Big-Bash-League-Logo.png" group-title="BIG BASH LEAGUE",15:15 - 20:06 - BIG BASH LEAGUE: BBL vs BBL - Willow CH2 AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=00ba1246b8dc4783fb36511dc0333e1f:0626f88483f3aec1592f4ef815b92ebc
+#KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ofvvguo95r/out/v1/ba44a38786294251a32bc59dcc215d2c/cenc.mpd
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
 
 #EXTINF:-1 tvg-id="1152" tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/Big-Bash-League-Logo.png" group-title="BIG BASH LEAGUE",15:15 - 20:06 - BIG BASH LEAGUE: BBL vs BBL - FANCODE ENG - FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -253,7 +253,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 
 #EXTINF:-1 tvg-id="1152" tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/Big-Bash-League-Logo.png" group-title="BIG BASH LEAGUE",15:15 - 20:06 - BIG BASH LEAGUE: BBL vs BBL - SKY SPORTS+ HD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -261,13 +261,37 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.50/hls/LLLLA.m3u8
+http://193.47.62.41/hls/WWWWWAA.m3u8
 
 #EXTINF:-1 tvg-id="1152" tvg-logo="https://1000logos.net/wp-content/uploads/2021/10/Big-Bash-League-Logo.png" group-title="BIG BASH LEAGUE",15:15 - 20:06 - BIG BASH LEAGUE: BBL vs BBL - PTV SPORTS - FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="1131" tvg-logo="https://images.seeklogo.com/logo-png/26/1/indian-super-league-logo-png_seeklogo-269160.png" group-title="INDIAN SUPER LEAGUE",18:30 - 23:15 - INDIAN SUPER LEAGUE: ISL vs ISL - SonyLiv Hindi AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
+#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
+#EXTVLCOPT:http-origin=https://www.sonyliv.com
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/footlive2112/HIN/master.m3u8
+
+#EXTINF:-1 tvg-id="1131" tvg-logo="https://images.seeklogo.com/logo-png/26/1/indian-super-league-logo-png_seeklogo-269160.png" group-title="INDIAN SUPER LEAGUE",18:30 - 23:15 - INDIAN SUPER LEAGUE: ISL vs ISL - SonyLiv English AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
+#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
+#EXTVLCOPT:http-origin=https://www.sonyliv.com
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120302/footlive2112/ENG/master.m3u8
+
+#EXTINF:-1 tvg-id="1131" tvg-logo="https://images.seeklogo.com/logo-png/26/1/indian-super-league-logo-png_seeklogo-269160.png" group-title="INDIAN SUPER LEAGUE",18:30 - 23:15 - INDIAN SUPER LEAGUE: ISL vs ISL - GHD SPORTS HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8
 
 #EXTINF:-1 tvg-id="12" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="INDIA WOMEN TOUR OF SOUTH AFRICA",19:00 - 02:00 - INDIA WOMEN TOUR OF SOUTH AFRICA: SA-W vs IND-W - Willow Cricbuzz FHD
 #KODIPROP:inputstream=inputstream.adaptive
