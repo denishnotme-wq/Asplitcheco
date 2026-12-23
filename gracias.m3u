@@ -15,6 +15,12 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd
 
+#EXTINF:-1 tvg-id="805" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Liga Portugal Betclic",01:45 - 04:15 - Liga Portugal Betclic: Braga vs Académico Viseu - HD SERVER 
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://live1080.nyxelledgepipeline.com/live/channel15.m3u8
+
 #EXTINF:-1 tvg-id="805" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Liga Portugal Betclic",01:45 - 04:15 - Liga Portugal Betclic: Braga vs Académico Viseu - SPORT DIGITAL - FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -37,28 +43,21 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://live05.yefpwmc.app/live/97885009_tsc.m3u8
 
-#EXTINF:-1 tvg-id="805" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Liga Portugal Betclic",01:45 - 04:15 - Liga Portugal Betclic: Braga vs Académico Viseu - HD SERVER 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live1080.nyxelledgepipeline.com/live/channel15.m3u8
-
 #EXTINF:-1 tvg-id="1054" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/334/image/dark" group-title="Football League Trophy",02:00 - 04:30 - Football League Trophy: Barnet vs Leicester - GHD SPORTS HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-http://193.47.62.44/hls/bbbb.m3u8
+http://193.47.62.59/hls/DUUU.m3u8
 
 #EXTINF:-1 tvg-id="1055" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/334/image/dark" group-title="Football League Trophy",02:00 - 04:30 - Football League Trophy: Luton vs Crystal Palace U21 - GHD SPORTS HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc/
-http://193.47.62.41/hls/ZTTTAAAAQQQ.m3u8
+http://193.47.62.59/hls/DUUUA.m3u8
 
 #EXTINF:-1 tvg-id="1057" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/334/image/dark" group-title="Football League Trophy",02:00 - 04:30 - Football League Trophy: Wycombe vs Arsenal U21 - GHD SPORTS HD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -66,13 +65,15 @@ http://193.47.62.41/hls/ZTTTAAAAQQQ.m3u8
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/ZTTTAAAAQQQQQ.m3u8
+http://193.47.62.59/hls/DUUUAAA.m3u8
 
-#EXTINF:-1 tvg-id="828" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/24/image/dark" group-title="League One",02:45 - 05:15 - League One: Mansfield vs Leyton Orient - CBS NETWORK 
+#EXTINF:-1 tvg-id="828" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/24/image/dark" group-title="League One",02:45 - 05:15 - League One: Mansfield vs Leyton Orient - GHD SPORTS HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-http://193.47.62.43/hls/CEEEAAA.m3u8
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/AJJJAAA.m3u8
 
 #EXTINF:-1 tvg-id="785" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark" group-title="Supercoppa Italiana",03:00 - 05:30 - Supercoppa Italiana: Inter vs Lazio - PREMIER SPORTS FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -82,12 +83,13 @@ http://193.47.62.43/hls/CEEEAAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
-#EXTINF:-1 tvg-id="785" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark" group-title="Supercoppa Italiana",03:00 - 05:30 - Supercoppa Italiana: Inter vs Lazio - D Sports - FHD
+#EXTINF:-1 tvg-id="785" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark" group-title="Supercoppa Italiana",03:00 - 05:30 - Supercoppa Italiana: Inter vs Lazio - D SPORTS  - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+#EXTVLCOPT:http-origin=https://amazon.com
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
 
 #EXTINF:-1 tvg-id="785" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark" group-title="Supercoppa Italiana",03:00 - 05:30 - Supercoppa Italiana: Inter vs Lazio - SPORT CZ FHD
@@ -98,14 +100,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 
-#EXTINF:-1 tvg-id="785" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark" group-title="Supercoppa Italiana",03:00 - 05:30 - Supercoppa Italiana: Inter vs Lazio - Nova Sports Greece AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
-
 #EXTINF:-1 tvg-id="785" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark" group-title="Supercoppa Italiana",03:00 - 05:30 - Supercoppa Italiana: Inter vs Lazio - ITALIA SPORTS FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -114,25 +108,31 @@ https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd
 
+#EXTINF:-1 tvg-id="785" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark" group-title="Supercoppa Italiana",03:00 - 05:30 - Supercoppa Italiana: Inter vs Lazio - Nova Sports Greece AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+
 #EXTINF:-1 tvg-id="785" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark" group-title="Supercoppa Italiana",03:00 - 05:30 - Supercoppa Italiana: Inter vs Lazio - GHD SPORTS HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.43/hls/FOOOQQQ.m3u8
+http://193.47.62.55/hls/SKKKK.m3u8
 
 #EXTINF:-1 tvg-id="785" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark" group-title="Supercoppa Italiana",03:00 - 05:30 - Supercoppa Italiana: Inter vs Lazio - CN SERVER HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live05.yefpwmc.app/live/87547578_tsc.m3u8
+https://live05.yefpwmc.app/live/08552895_tsc.m3u8
 
 #EXTINF:-1 tvg-id="785" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark" group-title="Supercoppa Italiana",03:00 - 05:30 - Supercoppa Italiana: Inter vs Lazio - HD SERVER 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
+https://xoilaczde.tv/truc-tiep/inter-milan-vs-lazio-luc-0300-ngay-23-12-2026/
 
 #EXTINF:-1 tvg-id="804" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Liga Portugal Betclic",03:45 - 06:15 - Liga Portugal Betclic: Sporting vs Estoril - BEIN ESPNAOL FHD
 #KODIPROP:inputstream=inputstream.adaptive
