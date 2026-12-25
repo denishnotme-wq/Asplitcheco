@@ -1,36 +1,4 @@
 #EXTM3U url-tvg=""
-#EXTINF:-1 tvg-id="1034" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Egyptian Premier League",01:00 - 03:30 - Egyptian Premier League: Cleopatra FC vs Al Ahly - GHD SPORTS - HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/MMMMA.m3u8
-
-#EXTINF:-1 tvg-id="1034" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Egyptian Premier League",01:00 - 03:30 - Egyptian Premier League: Cleopatra FC vs Al Ahly - CN SERVER HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live05.gdidnxi.app/live/16226575_tsc.m3u8
-
-#EXTINF:-1 tvg-id="1034" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Egyptian Premier League",01:00 - 03:30 - Egyptian Premier League: Cleopatra FC vs Al Ahly - HD SERVER 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live1080.nyxelledgepipeline.com/live/channel18.m3u8
-
-#EXTINF:-1 tvg-id="1040" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Egyptian Premier League",01:00 - 03:30 - Egyptian Premier League: Suez Petrojet vs Modern Sport - CN SERVER HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live05.gdidnxi.app/live/08552895_tsc.m3u8
-
-#EXTINF:-1 tvg-id="1040" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Egyptian Premier League",01:00 - 03:30 - Egyptian Premier League: Suez Petrojet vs Modern Sport - HD SERVER 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://live1080.nyxelledgepipeline.com/live/channel4.m3u8
-
 #EXTINF:-1 tvg-id="844" tvg-logo="https://iili.io/FDjaT1R.md.png" group-title="ONE Friday Fights",20:30 - 00:55 - ONE Friday Fights: Friday Fights vs Friday Fights - One Fight - AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
